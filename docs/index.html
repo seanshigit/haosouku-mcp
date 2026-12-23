@@ -3,27 +3,42 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Haosouku MCP Server &amp; 豆瓣直达脚本 - 好搜酷开源工具</title>
-  <meta name="description" content="好搜酷 (haosouku.com) 开源 MCP Server 与豆瓣影视一键直达油猴脚本，支持 Claude/Cursor 检索夸克、115、百度与 PikPak 实测网盘资源及 9.6 万部豆瓣片库。" />
+  <title>Haosouku MCP Server &amp; 垂直学习搜索专题 - 好搜酷开源工具</title>
+  <meta name="description" content="好搜酷 (haosouku.com) 开源 MCP Server v1.1.0，支持 Claude/Cursor 检索夸克、115、百度与 PikPak 实测网盘资源，涵盖雅思、考研、考公、Python、电子书、设计素材、无损音乐与软件工具等垂直专题。" />
   <style>
-    body{font-family:system-ui,-apple-system,sans-serif;max-width:780px;margin:40px auto;padding:0 20px;line-height:1.75;color:#1e293b}
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:800px;margin:40px auto;padding:0 20px;line-height:1.75;color:#1e293b}
     h1{font-size:26px;margin-bottom:8px}
+    h2{font-size:19px;margin-top:28px;border-bottom:1px solid #e2e8f0;padding-bottom:6px}
     .cta{display:inline-block;padding:10px 18px;background:#2563eb;color:#fff;border-radius:6px;text-decoration:none;font-weight:600;margin:8px 8px 8px 0}
     .cta.sec{background:#f1f5f9;color:#0f172a;border:1px solid #cbd5e1}
     pre{background:#0f172a;color:#e2e8f0;padding:14px;border-radius:8px;overflow:auto;font-size:13px}
     ul{padding-left:20px}
+    li{margin:5px 0}
     a{color:#2563eb}
   </style>
 </head>
 <body>
-  <h1>Haosouku MCP Server &amp; 豆瓣电影一键直达脚本</h1>
-  <p>本开源项目为 <a href="https://haosouku.com/">好搜酷（haosouku.com）</a> 提供零依赖 MCP 服务端与豆瓣油猴辅助脚本，支持在 AI 助手或豆瓣页面直接检索夸克、115、百度、阿里、PikPak 等 11 大网盘实测分享与 9.6 万+ 部影视片库。</p>
+  <h1>Haosouku MCP Server v1.1.0 &amp; 好搜酷开源工具</h1>
+  <p>本开源项目为 <a href="https://haosouku.com/">好搜酷（haosouku.com）</a> 提供零依赖 MCP 服务端，支持在 Claude Desktop、Cursor、Windsurf 等 AI 助手中直接检索夸克、115、百度、阿里、PikPak 等 11 大网盘实测分享、垂直学习专题与 9.6 万+ 部影视片库。</p>
   <p>
     <a class="cta" href="https://haosouku.com/">访问好搜酷官网</a>
-    <a class="cta sec" href="https://raw.githubusercontent.com/seanshigit/haosouku-mcp/main/userscript/douban-haosouku-helper.user.js">一键安装豆瓣油猴脚本</a>
+    <a class="cta sec" href="https://github.com/seanshigit/douban-haosouku-userscript">豆瓣油猴脚本独立仓库</a>
     <a class="cta sec" href="https://github.com/seanshigit/haosouku-mcp">GitHub 源码仓库</a>
   </p>
-  <h2>常用入口导航</h2>
+
+  <h2>新增垂直学习与实用资源搜索专题（v1.1.0）</h2>
+  <ul>
+    <li><a href="https://haosouku.com/topic/ielts">雅思备考资料专题（/topic/ielts）</a> — 听力、阅读、写作与口语备考合集</li>
+    <li><a href="https://haosouku.com/topic/kaoyan">考研复习资料专题（/topic/kaoyan）</a> — 公共课与专业课公开网盘备考资料</li>
+    <li><a href="https://haosouku.com/topic/kaogong">考公行测申论专题（/topic/kaogong）</a> — 国考/省考真题与复习资料检索</li>
+    <li><a href="https://haosouku.com/topic/python">Python 编程学习专题（/topic/python）</a> — 入门教程、数据分析与实战项目</li>
+    <li><a href="https://haosouku.com/topic/ebooks">电子书与阅读专题（/topic/ebooks）</a> — 常见电子书格式与公开书单检索</li>
+    <li><a href="https://haosouku.com/topic/design-assets">设计素材专题（/topic/design-assets）</a> — UI 组件、字体、模板与平面素材</li>
+    <li><a href="https://haosouku.com/topic/lossless-music">无损音乐专题（/topic/lossless-music）</a> — FLAC / Hi-Res 音频公开检索入口</li>
+    <li><a href="https://haosouku.com/category/software">软件与效率工具分类（/category/software）</a> — 常用跨平台工具与软件目录</li>
+  </ul>
+
+  <h2>常用片库与公开目录导航</h2>
   <ul>
     <li><a href="https://haosouku.com/media">9.6 万+ 豆瓣高分电影与电视剧片库</a></li>
     <li><a href="https://haosouku.com/media/lists">229 份豆瓣高分精选专题片单</a></li>
@@ -33,6 +48,7 @@
     <li><a href="https://haosouku.com/guide">网盘搜索技巧与 4K 蓝光画质辨别指南</a></li>
     <li><a href="https://haosouku.com/site-index">好搜酷全站索引地图</a></li>
   </ul>
+
   <h2>MCP 客户端配置示例</h2>
   <pre>{
   "mcpServers": {

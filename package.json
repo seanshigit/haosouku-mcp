@@ -1,6 +1,6 @@
 {
   "name": "haosouku-mcp",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "MCP Server for Haosouku (https://haosouku.com) — search verified Quark, 115, Baidu, Aliyun, PikPak pan links and 96,000+ Douban-indexed movie/TV metadata.",
   "type": "module",
   "bin": {

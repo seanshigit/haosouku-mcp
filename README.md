@@ -3,14 +3,14 @@
 [![Website](https://img.shields.io/badge/Website-haosouku.com-2563eb)](https://haosouku.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
-Open-source Model Context Protocol (MCP) server and Douban userscript for [Haosouku (好搜酷)](https://haosouku.com/) — a fast Chinese movie/TV catalog (96,000+ Douban-indexed titles) and verified public cloud-drive resource search engine (Quark, 115, Baidu, Aliyun, PikPak, UC, Xunlei, and magnet links).
+Open-source Model Context Protocol (MCP) server for [Haosouku (好搜酷)](https://haosouku.com/) — a fast Chinese movie/TV catalog (96,000+ Douban-indexed titles), structured study/knowledge hubs, and verified public cloud-drive resource search engine (Quark, 115, Baidu, Aliyun, PikPak, UC, Xunlei, and magnet links).
 
 ## Features
 
 - **Zero-dependency MCP Server (`index.mjs`)**: Connects Claude Desktop, Cursor, Windsurf, Cline, and any MCP client to Haosouku's public search and catalog APIs.
   - `search_pan_resources`: Search verified public Quark, 115, Baidu, Aliyun, PikPak, UC, Xunlei, and magnet links with extraction codes.
   - `lookup_media_detail`: Query Douban ratings, release year, genres, cast, and live pan-link availability by title or Douban subject ID.
-- **Douban Userscript (`userscript/douban-haosouku-helper.user.js`)**: Adds a clean one-click panel on `movie.douban.com/subject/*` to jump directly to free online playback and verified Quark/115/PikPak pan search on [haosouku.com](https://haosouku.com/).
+- **Dedicated Douban Userscript**: Maintained in [seanshigit/douban-haosouku-userscript](https://github.com/seanshigit/douban-haosouku-userscript) (also mirrored at `userscript/douban-haosouku-helper.user.js`) for one-click shortcuts on `movie.douban.com/subject/*`.
 
 ## Quick Start (MCP Server)
 
@@ -33,10 +33,24 @@ Add to your MCP client config (Claude Desktop / Cursor / Windsurf):
 }
 ```
 
+## Vertical Search & Learning Hubs (New in v1.1.0)
+
+Beyond film and TV metadata, Haosouku indexes curated non-piracy vertical search hubs for exam prep, programming, books, design, audio, and software tools:
+
+- **IELTS Exam Prep Hub（雅思备考专题）**: https://haosouku.com/topic/ielts
+- **Kaoyan Grad-Exam Hub（考研资料专题）**: https://haosouku.com/topic/kaoyan
+- **Civil Service Exam Hub（考公资料专题）**: https://haosouku.com/topic/kaogong
+- **Python Learning Hub（Python 编程专题）**: https://haosouku.com/topic/python
+- **E-Books & Reading Hub（电子书专题）**: https://haosouku.com/topic/ebooks
+- **Design Assets Hub（设计素材专题）**: https://haosouku.com/topic/design-assets
+- **Lossless Music Hub（无损音乐专题）**: https://haosouku.com/topic/lossless-music
+- **Software & Utilities Category（软件工具分类）**: https://haosouku.com/category/software
+
 ## Install Douban Userscript (Tampermonkey / Violentmonkey)
 
-Install directly from raw GitHub URL:
-- [douban-haosouku-helper.user.js](https://raw.githubusercontent.com/seanshigit/haosouku-mcp/main/userscript/douban-haosouku-helper.user.js)
+Install directly from the dedicated open-source repository:
+- Repository: https://github.com/seanshigit/douban-haosouku-userscript
+- One-Click Install: [douban-haosouku-helper.user.js](https://raw.githubusercontent.com/seanshigit/douban-haosouku-userscript/main/douban-haosouku-helper.user.js)
 
 ## Public Directory Links
 
