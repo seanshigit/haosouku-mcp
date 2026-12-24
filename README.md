@@ -63,3 +63,17 @@ Install directly from the dedicated open-source repository:
 - Search & 4K Quality Guides: https://haosouku.com/guide
 - Full Site Index: https://haosouku.com/site-index
 - AI / LLM Index (`llms.txt`): https://haosouku.com/llms.txt
+
+## 4K / NAS / Infuse / VidHub Technical Guides
+
+- [Apple TV & Infuse 4K Dolby Vision Guide](https://haosouku.com/guide/apple-tv-infuse-dolby-vision)
+- [Android TV VidHub & Quark/Aliyun 4K Setup](https://haosouku.com/guide/android-tv-vidhub-dangbei-netdisk)
+- [NAS Jellyfin + Quark/115 4K Poster Wall Guide](https://haosouku.com/guide/nas-jellyfin-quark-115-4k-guide)
+- [AList / OpenList + Emby STRM 4K Guide](https://haosouku.com/guide/alist-quark-115-emby-4k)
+- [fnOS + CloudDrive2 4K Media Wall Guide](https://haosouku.com/guide/fnos-clouddrive2-quark-115-wall)
+
+## Related Open-Source Tools
+
+- **Chrome / Edge Extension (Manifest V3)**: [seanshigit/douban-haosouku-extension](https://github.com/seanshigit/douban-haosouku-extension) ([Docs](https://seanshigit.github.io/douban-haosouku-extension/))
+- **Tampermonkey / Violentmonkey Userscript**: [seanshigit/douban-haosouku-userscript](https://github.com/seanshigit/douban-haosouku-userscript) ([Docs](https://seanshigit.github.io/douban-haosouku-userscript/))
+- **MCP Server Docs**: https://seanshigit.github.io/haosouku-mcp/
